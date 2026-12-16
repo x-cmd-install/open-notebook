@@ -37,22 +37,22 @@ Total: **97,170** lines of code across **469** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 42,912 · **Forks**: 4,938 · **Open issues**: 684 · **Contributors**: 139
+- **Stars**: 42,944 · **Forks**: 4,943 · **Open issues**: 686 · **Contributors**: 139
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 664 · **Open PRs**: 40 · **Closed issues**: 570 · **Open issues**: 114 · **Commits**: 1230
+- **Releases**: 45 · **Merged PRs**: 664 · **Open PRs**: 43 · **Closed issues**: 570 · **Open issues**: 116 · **Commits**: 1230
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 29 | 28 | 9 | 13 | 29 |
-| last60d | 2026-10-16 | 2 | 94 | 30 | 19 | 16 | 122 |
-| 90d | 2026-09-16 | 3 | 150 | 36 | 68 | 25 | 207 |
-| last180d | 2026-06-18 | 8 | 357 | 39 | 160 | 65 | 394 |
-| 360d | 2025-12-20 | 25 | 584 | 40 | 394 | 103 | 675 |
-| last720d | 2024-12-25 | 33 | 651 | 40 | 558 | 114 | 1019 |
+| 30d | 2026-11-16 | 1 | 27 | 31 | 8 | 15 | 29 |
+| last60d | 2026-10-17 | 2 | 92 | 33 | 18 | 17 | 122 |
+| 90d | 2026-09-17 | 3 | 149 | 39 | 68 | 27 | 207 |
+| last180d | 2026-06-19 | 7 | 354 | 42 | 158 | 66 | 394 |
+| 360d | 2025-12-21 | 25 | 584 | 43 | 393 | 105 | 675 |
+| last720d | 2024-12-26 | 33 | 651 | 43 | 558 | 116 | 1019 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for open-notebook lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:40:00Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:45:11Z._
