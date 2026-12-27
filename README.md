@@ -14,13 +14,13 @@ x install open-notebook
 
 ## Code insight
 
-Total: **104,844** lines of code across **502** files in the top 5 languages.
+Total: **106,719** lines of code across **506** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 37,239 | 2,237 | 7,273 | 187 |
-| TypeScript | 26,911 | 990 | 1,165 | 129 |
-| Tsx | 24,695 | 919 | 2,766 | 173 |
+| Python | 37,976 | 2,221 | 7,365 | 190 |
+| TypeScript | 28,010 | 999 | 1,170 | 130 |
+| Tsx | 24,734 | 927 | 2,774 | 173 |
 | Json | 14,354 | 0 | 0 | 4 |
 | Yaml | 414 | 321 | 30 | 9 |
 
@@ -37,22 +37,22 @@ Total: **104,844** lines of code across **502** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 43,271 · **Forks**: 4,994 · **Open issues**: 696 · **Contributors**: 161
+- **Stars**: 43,316 · **Forks**: 5,006 · **Open issues**: 696 · **Contributors**: 163
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 702 · **Open PRs**: 30 · **Closed issues**: 581 · **Open issues**: 115 · **Commits**: 1269
+- **Releases**: 45 · **Merged PRs**: 708 · **Open PRs**: 28 · **Closed issues**: 584 · **Open issues**: 112 · **Commits**: 1275
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 57 | 22 | 15 | 16 | 68 |
-| last60d | 2026-10-27 | 2 | 122 | 24 | 27 | 18 | 155 |
-| 90d | 2026-09-27 | 3 | 184 | 27 | 75 | 28 | 246 |
-| last180d | 2026-06-29 | 7 | 368 | 29 | 157 | 56 | 426 |
-| 360d | 2025-12-31 | 25 | 622 | 30 | 386 | 103 | 714 |
-| last720d | 2025-01-05 | 33 | 689 | 30 | 569 | 115 | 1058 |
+| 30d | 2026-11-27 | 1 | 61 | 20 | 18 | 13 | 61 |
+| last60d | 2026-10-28 | 2 | 128 | 22 | 29 | 15 | 156 |
+| 90d | 2026-09-28 | 3 | 190 | 25 | 78 | 25 | 210 |
+| last180d | 2026-06-30 | 7 | 374 | 27 | 160 | 53 | 425 |
+| 360d | 2026-01-01 | 25 | 627 | 28 | 388 | 98 | 708 |
+| last720d | 2025-01-06 | 33 | 695 | 28 | 572 | 112 | 1064 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for open-notebook lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:52:02Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:47:40Z._
